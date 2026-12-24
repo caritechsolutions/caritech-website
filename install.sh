@@ -89,7 +89,13 @@ fi
 $RELOAD || { undo; fail "nginx would not reload; the new site was removed again."; }
 
 say "Checking"
-if out="$(curl -fsS -m 10 -H "Host: $DOMAIN" "$CHECK_URL" 2>/dev/null)" && printf '%s' "$out" | grep -q "Caritech Solutions"; then
+# nginx takes a moment to swap to the new configuration, so the test is tried a few times.
+ok=0
+for _ in 1 2 3 4 5 6; do
+  if out="$(curl -fsS -m 10 -H "Host: $DOMAIN" "$CHECK_URL" 2>/dev/null)" && printf '%s' "$out" | grep -q "Caritech Solutions"; then ok=1; break; fi
+  sleep 1
+done
+if [ "$ok" -eq 1 ]; then
   echo "  OK: this server answers for $DOMAIN with the Caritech page."
 else
   echo "  NOT CONFIRMED: nginx accepted the site but the test request did not return the page. Send this whole output back."
