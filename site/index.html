@@ -10,7 +10,7 @@
 <meta property="og:title" content="Caritech Solutions Inc.">
 <meta property="og:description" content="Television, software and networks, engineered in Barbados.">
 <meta property="og:url" content="https://caritech.net/">
-<meta name="theme-color" content="#0c2733">
+<meta name="theme-color" content="#06202b">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
@@ -21,106 +21,163 @@
 </script>
 </head>
 <body>
-<div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 
+<div class="stage">
 <header class="top wrap">
-  <a class="mark" href="/" aria-label="Caritech Solutions, home">Caritech<span>Solutions</span></a>
+  <a class="mark" href="/" aria-label="Caritech Solutions, home"><i aria-hidden="true"></i>Caritech<span>Solutions</span></a>
   <nav aria-label="Sections">
     <a href="#work">What we do</a>
     <a href="#built">What we've built</a>
-    <a href="#contact">Contact</a>
+    <a class="btn small" href="#contact">Talk to us</a>
   </nav>
 </header>
 
-<main>
 <section class="hero wrap">
-  <h1>Television, software and networks, engineered in Barbados.</h1>
-  <p class="lede">Caritech Solutions builds and runs the technology behind TV services, apps and business networks across the Caribbean.</p>
+  <div class="pitch">
+    <h1>Television, software and networks, engineered in Barbados.</h1>
+    <p class="lede">We build and run the technology behind TV services, apps and business networks across the Caribbean.</p>
+    <p class="acts"><a class="btn" href="#contact">Talk to us</a><a class="btn ghost" href="#work">See what we do</a></p>
+  </div>
 
-  <figure class="chain" aria-labelledby="chain-cap">
-    <svg viewBox="0 0 1120 250" role="img" aria-labelledby="chain-cap" preserveAspectRatio="xMidYMid meet">
-      <g class="wire">
-        <path d="M168 96H232M400 96H464M632 96H696M864 96H928"/>
+  <figure class="scene">
+    <svg viewBox="0 0 640 520" role="img" aria-labelledby="scene-t">
+      <title id="scene-t">A signal travelling from a headend up to a satellite and down to a television, a phone and a set-top box, with a second route over fibre.</title>
+      <defs>
+        <path id="up" d="M112 318 C 140 170, 230 96, 300 78"/>
+        <path id="dn1" d="M340 80 C 420 110, 468 180, 482 262"/>
+        <path id="dn2" d="M344 74 C 470 84, 566 190, 584 300"/>
+        <path id="gnd" d="M176 420 H 300 V 452 H 398"/>
+        <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#19c3d1" stop-opacity=".35"/><stop offset="1" stop-color="#19c3d1" stop-opacity="0"/></radialGradient>
+      </defs>
+
+      <circle cx="320" cy="76" r="150" fill="url(#glow)"/>
+      <g class="rings"><circle cx="320" cy="76" r="46"/><circle cx="320" cy="76" r="92"/><circle cx="320" cy="76" r="138"/></g>
+
+      <g class="path"><use href="#up"/><use href="#dn1"/><use href="#dn2"/><use href="#gnd"/></g>
+
+      <!-- satellite -->
+      <g class="sat">
+        <rect x="262" y="62" width="34" height="28" rx="3" class="panel"/><rect x="344" y="62" width="34" height="28" rx="3" class="panel"/>
+        <path d="M279 62V90M361 62V90M262 76H296M344 76H378" class="cell"/>
+        <rect x="300" y="56" width="40" height="40" rx="6" class="body"/>
+        <circle cx="320" cy="76" r="7" class="lens"/>
       </g>
-      <g class="flow" aria-hidden="true">
-        <path d="M168 96H232M400 96H464M632 96H696M864 96H928"/>
+
+      <!-- headend rack -->
+      <g class="rack">
+        <rect x="56" y="318" width="120" height="150" rx="8" class="box"/>
+        <rect x="70" y="334" width="92" height="22" rx="3" class="slot"/><rect x="70" y="364" width="92" height="22" rx="3" class="slot"/>
+        <rect x="70" y="394" width="92" height="22" rx="3" class="slot"/><rect x="70" y="424" width="92" height="22" rx="3" class="slot"/>
+        <g class="led"><circle cx="82" cy="345" r="3.5"/><circle cx="94" cy="345" r="3.5"/><circle cx="82" cy="375" r="3.5"/><circle cx="94" cy="375" r="3.5"/><circle cx="82" cy="405" r="3.5"/><circle cx="94" cy="405" r="3.5"/><circle cx="82" cy="435" r="3.5"/><circle cx="94" cy="435" r="3.5"/></g>
+        <path d="M112 345H150M112 375H150M112 405H150M112 435H150" class="vent"/>
+        <text x="116" y="494" class="cap">Headend</text>
       </g>
-      <g class="taps">
-        <path d="M316 132V176H548V132M548 176H780V132"/>
+
+      <!-- television showing colour bars -->
+      <g class="tv">
+        <rect x="398" y="262" width="168" height="108" rx="8" class="box"/>
+        <g class="bars-in">
+          <rect x="408" y="272" width="21.2" height="88" fill="#e9eef0"/><rect x="429.2" y="272" width="21.2" height="88" fill="#f2c81b"/>
+          <rect x="450.4" y="272" width="21.2" height="88" fill="#19c3d1"/><rect x="471.6" y="272" width="21.2" height="88" fill="#2bbf6a"/>
+          <rect x="492.8" y="272" width="21.2" height="88" fill="#d445a8"/><rect x="514" y="272" width="21.2" height="88" fill="#e5443f"/>
+          <rect x="535.2" y="272" width="20.8" height="88" fill="#2f5fe0"/>
+        </g>
+        <path d="M452 370V386M512 370V386M436 388H528" class="stand"/>
+        <rect x="398" y="436" width="110" height="30" rx="6" class="box"/>
+        <circle cx="414" cy="451" r="3.5" class="on"/><path d="M430 451H492" class="vent"/>
+        <text x="453" y="494" class="cap">Set-top box</text>
       </g>
-      <g class="node">
-        <rect x="24" y="60" width="144" height="72" rx="4"/>
-        <rect x="232" y="60" width="168" height="72" rx="4"/>
-        <rect x="464" y="60" width="168" height="72" rx="4"/>
-        <rect x="696" y="60" width="168" height="72" rx="4"/>
-        <rect class="end" x="928" y="60" width="168" height="72" rx="4"/>
+
+      <!-- phone -->
+      <g class="phone">
+        <rect x="560" y="300" width="56" height="104" rx="10" class="box"/>
+        <rect x="567" y="312" width="42" height="26" rx="3" fill="#19c3d1"/>
+        <path d="M567 348H609M567 358H598M567 368H604" class="vent"/>
+        <circle cx="588" cy="390" r="5" class="on"/>
       </g>
-      <g class="lbl">
-        <text x="96" y="92">Source</text><text class="sub" x="96" y="112">studio, satellite feed</text>
-        <text x="316" y="92">Encode</text><text class="sub" x="316" y="112">compress the picture</text>
-        <text x="548" y="92">Package</text><text class="sub" x="548" y="112">channels, guide, security</text>
-        <text x="780" y="92">Deliver</text><text class="sub" x="780" y="112">satellite, fibre, internet</text>
-        <text class="on" x="1012" y="92">Screen</text><text class="sub on" x="1012" y="112">set-top box, phone, TV</text>
+
+      <!-- packets -->
+      <g class="pk">
+        <circle r="6" fill="#f2c81b"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#up"/></animateMotion></circle>
+        <circle r="6" fill="#d445a8"><animateMotion dur="3.2s" begin="-1.6s" repeatCount="indefinite"><mpath href="#up"/></animateMotion></circle>
+        <circle r="5.5" fill="#19c3d1"><animateMotion dur="2.6s" begin="-.4s" repeatCount="indefinite"><mpath href="#dn1"/></animateMotion></circle>
+        <circle r="5.5" fill="#f2c81b"><animateMotion dur="2.6s" begin="-1.7s" repeatCount="indefinite"><mpath href="#dn1"/></animateMotion></circle>
+        <circle r="5.5" fill="#2bbf6a"><animateMotion dur="3s" begin="-.9s" repeatCount="indefinite"><mpath href="#dn2"/></animateMotion></circle>
+        <circle r="5.5" fill="#e5443f"><animateMotion dur="3s" begin="-2.3s" repeatCount="indefinite"><mpath href="#dn2"/></animateMotion></circle>
+        <circle r="5" fill="#fff"><animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#gnd"/></animateMotion></circle>
+        <circle r="5" fill="#19c3d1"><animateMotion dur="2.8s" begin="-1.4s" repeatCount="indefinite"><mpath href="#gnd"/></animateMotion></circle>
       </g>
-      <g class="note">
-        <text x="548" y="204">Monitoring, billing and the network underneath</text>
-      </g>
+      <text x="236" y="412" class="tag">fibre and internet</text>
+      <text x="196" y="176" class="tag">satellite</text>
     </svg>
-    <ol class="steps">
-      <li><b>Source</b> studio, satellite feed</li>
-      <li><b>Encode</b> compress the picture</li>
-      <li><b>Package</b> channels, guide, security</li>
-      <li><b>Deliver</b> satellite, fibre, internet</li>
-      <li class="on"><b>Screen</b> set-top box, phone, TV</li>
-    </ol>
-    <figcaption id="chain-cap">How a channel gets from its source to a screen. We design, build and look after every stage.</figcaption>
   </figure>
 </section>
 
+<div class="ticker" aria-label="Technologies we work with">
+  <ul>
+    <li>DVB-S2</li><li>IPTV</li><li>HLS</li><li>RIST</li><li>ATSC</li><li>Conditional access</li><li>IGMP multicast</li><li>VLANs</li><li>WireGuard</li><li>Firewalls</li><li>CCTV</li><li>Flutter</li><li>Laravel</li><li>Android</li>
+    <li aria-hidden="true">DVB-S2</li><li aria-hidden="true">IPTV</li><li aria-hidden="true">HLS</li><li aria-hidden="true">RIST</li><li aria-hidden="true">ATSC</li><li aria-hidden="true">Conditional access</li><li aria-hidden="true">IGMP multicast</li><li aria-hidden="true">VLANs</li><li aria-hidden="true">WireGuard</li><li aria-hidden="true">Firewalls</li><li aria-hidden="true">CCTV</li><li aria-hidden="true">Flutter</li><li aria-hidden="true">Laravel</li><li aria-hidden="true">Android</li>
+  </ul>
+</div>
+</div>
+
+<main>
 <section id="work" class="work wrap">
   <h2>What we do</h2>
+  <p class="intro">Three kinds of work, usually on the same project: getting pictures to screens, writing the software around them, and building the network they run on.</p>
 
-  <div class="row">
-    <h3>Television and broadcast</h3>
-    <ul>
-      <li>Satellite and IPTV headends: encoding, multiplexing and conditional access</li>
-      <li>IPTV platforms and apps for set-top boxes, phones and smart TVs</li>
-      <li>Hotel TV systems, in-house channels and digital signage</li>
-      <li>Programme guides, playout and channel monitoring</li>
-      <li>Dependable video links over satellite and the internet</li>
-    </ul>
-  </div>
+  <div class="trio">
+    <article class="area a1">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 44a22 22 0 0 1 31-31z"/><path d="M30 28l12-12"/><circle cx="44" cy="14" r="4"/><path d="M26 44l-6 12h20l-6-9"/><path d="M50 26a12 12 0 0 1 0 14M56 20a22 22 0 0 1 0 26" class="thin"/></svg>
+      <h3>Television and broadcast</h3>
+      <ul>
+        <li>Satellite and IPTV headends: encoding, multiplexing and conditional access</li>
+        <li>IPTV platforms and apps for set-top boxes, phones and smart TVs</li>
+        <li>Hotel TV systems, in-house channels and digital signage</li>
+        <li>Programme guides, playout and channel monitoring</li>
+        <li>Dependable video links over satellite and the internet</li>
+      </ul>
+    </article>
 
-  <div class="row">
-    <h3>Software and apps</h3>
-    <ul>
-      <li>Mobile and web apps, from first sketch to the app stores</li>
-      <li>Billing, payments and subscriber management</li>
-      <li>Ride-hailing, delivery and vehicle tracking</li>
-      <li>Admin panels, dashboards and links between systems</li>
-    </ul>
-  </div>
+    <article class="area a2">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="18" y="6" width="28" height="52" rx="6"/><path d="M28 50h8"/><path d="M25 38c4-10 10 0 14-12" class="thin"/><circle cx="25" cy="38" r="3"/><circle cx="39" cy="26" r="3"/></svg>
+      <h3>Software and apps</h3>
+      <ul>
+        <li>Mobile and web apps, from first sketch to the app stores</li>
+        <li>Billing, payments and subscriber management</li>
+        <li>Ride-hailing, delivery and vehicle tracking</li>
+        <li>Admin panels, dashboards and links between systems</li>
+      </ul>
+    </article>
 
-  <div class="row">
-    <h3>Networks and security</h3>
-    <ul>
-      <li>Firewalls, switching and VLAN design</li>
-      <li>Multicast video networks with IGMP</li>
-      <li>Private VPN links between branches and properties</li>
-      <li>Wi-Fi and fibre for hotels and offices</li>
-      <li>CCTV and surveillance</li>
-    </ul>
+    <article class="area a3">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 14v14M32 28L14 46M32 28l18 18M14 46h36" class="thin"/><rect x="24" y="6" width="16" height="12" rx="3"/><rect x="6" y="42" width="16" height="12" rx="3"/><rect x="42" y="42" width="16" height="12" rx="3"/><circle cx="32" cy="30" r="5"/></svg>
+      <h3>Networks and security</h3>
+      <ul>
+        <li>Firewalls, switching and VLAN design</li>
+        <li>Multicast video networks with IGMP</li>
+        <li>Private VPN links between branches and properties</li>
+        <li>Wi-Fi and fibre for hotels and offices</li>
+        <li>CCTV and surveillance</li>
+      </ul>
+    </article>
   </div>
 </section>
 
 <section id="built" class="built wrap">
   <h2>What we've built</h2>
   <div class="pair">
-    <article>
+    <article class="tile ride">
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 320 200"><path d="M-10 150C60 150 70 60 140 60s70 80 140 80 60-60 60-60" class="road"/><path d="M-10 150C60 150 70 60 140 60s70 80 140 80" class="route"/><circle cx="34" cy="146" r="9" class="pin"/><path d="M280 114c-10 0-17 8-17 17 0 12 17 27 17 27s17-15 17-27c0-9-7-17-17-17z" class="drop"/><circle cx="280" cy="131" r="6" fill="#fff"/><g class="car"><rect x="-19" y="-11" width="38" height="22" rx="7"/><rect class="glass" x="2" y="-7" width="9" height="14" rx="3"/><rect class="glass" x="-13" y="-7" width="6" height="14" rx="3"/><animateMotion dur="6s" repeatCount="indefinite" rotate="auto" path="M-10 150C60 150 70 60 140 60s70 80 140 80"/></g></svg>
+      </div>
       <h3>Ride Coop</h3>
       <p>A ride, delivery and route-van service for Barbados, and a project of the island's cooperative movement. We built the rider and driver apps, the dispatch system and the fleet owners' portal.</p>
     </article>
-    <article>
+    <article class="tile cable">
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 320 200"><g class="grid"><rect x="22" y="26" width="84" height="48" rx="5"/><rect x="118" y="26" width="84" height="48" rx="5" class="hot"/><rect x="214" y="26" width="84" height="48" rx="5"/><rect x="22" y="86" width="84" height="48" rx="5"/><rect x="118" y="86" width="84" height="48" rx="5"/><rect x="214" y="86" width="84" height="48" rx="5" class="hot2"/></g><path d="M22 160H298" class="rail"/><rect x="22" y="154" width="132" height="12" rx="6" class="prog"/></svg>
+      </div>
       <h3>Coop Cable</h3>
       <p>A Barbadian-owned satellite TV provider. Caritech is its technology arm, responsible for the platform that carries its channels to homes and hotels.</p>
       <p><a href="https://coopcable.com/" rel="noopener">Visit coopcable.com</a></p>
@@ -132,12 +189,13 @@
   <div class="wrap">
     <h2>Talk to us</h2>
     <p class="lede">Tell us what you need to put on screen, build or connect, and we'll tell you how we'd do it.</p>
+    <p class="big"><a href="mailto:info@caritech.net">info@caritech.net</a></p>
     <dl>
-      <div><dt>Email</dt><dd><a href="mailto:info@caritech.net">info@caritech.net</a></dd></div>
       <div><dt>Phone</dt><dd><a href="tel:+12462499434">+1 (246) 249-9434</a></dd></div>
-      <div><dt>Address</dt><dd>Pegwell Boggs<br>Christ Church<br>Barbados</dd></div>
+      <div><dt>Address</dt><dd>Pegwell Boggs, Christ Church, Barbados</dd></div>
     </dl>
   </div>
+  <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 </section>
 </main>
 
