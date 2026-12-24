@@ -84,7 +84,7 @@ h1{margin:0;font-size:var(--s4);line-height:1;font-weight:800;font-stretch:122%;
 
 /* ---------- what we've built ---------- */
 .built{padding-block:clamp(2rem,5vw,3.5rem) clamp(3.5rem,8vw,6rem)}
-.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1.25rem;margin-top:2rem}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1.25rem;margin-top:2rem}
 .tile{border-radius:18px;overflow:hidden;padding:0 2rem 2rem}
 .tile .art{margin:0 -2rem 1.5rem}
 .tile .art svg{display:block;width:100%;height:auto}
@@ -106,6 +106,12 @@ h1{margin:0;font-size:var(--s4);line-height:1;font-weight:800;font-stretch:122%;
 .cable .prog{fill:var(--y)}
 .cable a{color:var(--c);font-weight:700}
 .cable a:hover{color:#fff}
+
+.patsy{background:#b02c86;color:#fff}
+.patsy .art{background:#96216f}
+.patsy .wave rect{fill:#fff;transform-box:fill-box;transform-origin:center;animation:talk 1.1s ease-in-out infinite alternate}
+.patsy .wave rect:nth-child(2n){animation-delay:-.35s}.patsy .wave rect:nth-child(3n){animation-delay:-.7s;fill:var(--y)}
+@keyframes talk{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
 
 /* ---------- contact ---------- */
 .contact{background:var(--deep);color:#e6eef1;padding-top:clamp(3.5rem,8vw,6rem)}
@@ -135,6 +141,7 @@ h1{margin:0;font-size:var(--s4);line-height:1;font-weight:800;font-stretch:122%;
   html{scroll-behavior:auto}
   .scene .rings circle,.scene .led circle,.ticker ul{animation:none}
   .scene .pk,.ride .car{display:none}
+  .patsy .wave rect{animation:none}
   .ticker ul{flex-wrap:wrap;width:auto;padding-inline:1.25rem;row-gap:.5rem}
   .ticker li[aria-hidden]{display:none}
   .btn,.area{transition:none}
